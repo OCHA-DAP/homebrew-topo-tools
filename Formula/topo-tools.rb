@@ -3,8 +3,8 @@ class TopoTools < Formula
 
   desc "DuckDB-powered geospatial topology utilities"
   homepage "https://github.com/OCHA-DAP/topo-tools"
-  url "https://files.pythonhosted.org/packages/ad/1d/f9756c11da93d79fd118765eeeabb0849020602502cc793ac26b7ae3e4cb/topo_tools-0.30.1.tar.gz"
-  sha256 "447dbeacaa902ba548ec7690872a95f0333ffae7f34bc49fdc176cbc5cec3157"
+  url "https://files.pythonhosted.org/packages/42/ca/f6dcbcf50885fd282801d05368dfb85d9f448c2d7727e99a0c3504f090f0/topo_tools-0.30.2.tar.gz"
+  sha256 "14ae96cbc535fb475a6848e31213fedff6f8dc109c2d2b8979c499be74196c5a"
   license "MIT"
 
   depends_on "python@3.14"
@@ -30,8 +30,8 @@ class TopoTools < Formula
   end
 
   resource "duckdb" do
-    url "https://files.pythonhosted.org/packages/04/85/8ab6983bde86459bc7cc6a9b0d6bd5eaafa5a7f73a4bb492126dc9971b68/duckdb-2.0.1-cp312-abi3-macosx_10_15_universal2.whl"
-    sha256 "4c70c88a9cfb4dc6d4b1892da39a2974e6b51b67845cc12e192a99ec4e41b211"
+    url "https://files.pythonhosted.org/packages/49/d8/ebb8ff07c617d1a8c25e7f7718a6955d2d5f7e539ec5219be1da478c0a42/duckdb-2.0.1.tar.gz"
+    sha256 "5b3f493140e35b75298ee0fc606d98e3065e8601e64fe81b09326de7a6fd68e0"
   end
 
   resource "psutil" do
