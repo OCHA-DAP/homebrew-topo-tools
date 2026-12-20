@@ -3,8 +3,8 @@ class TopoTools < Formula
 
   desc "DuckDB-powered geospatial topology utilities"
   homepage "https://github.com/OCHA-DAP/topo-tools"
-  url "https://files.pythonhosted.org/packages/ad/1d/f9756c11da93d79fd118765eeeabb0849020602502cc793ac26b7ae3e4cb/topo_tools-0.30.1.tar.gz"
-  sha256 "447dbeacaa902ba548ec7690872a95f0333ffae7f34bc49fdc176cbc5cec3157"
+  url "https://files.pythonhosted.org/packages/42/ca/f6dcbcf50885fd282801d05368dfb85d9f448c2d7727e99a0c3504f090f0/topo_tools-0.30.2.tar.gz"
+  sha256 "14ae96cbc535fb475a6848e31213fedff6f8dc109c2d2b8979c499be74196c5a"
   license "MIT"
 
   depends_on "python@3.14"
